@@ -1,9 +1,9 @@
 {
   "template": "store",
   "name": "testing buy",
-  "version": 2,
+  "version": 3,
   "admin": "admin.html",
-  "exportedAt": "2026-11-27T21:50:20.621Z",
+  "exportedAt": "2026-11-27T21:52:01.520Z",
   "generator": "Site Studio",
   "studioBuild": {
     "id": "23fe376",
