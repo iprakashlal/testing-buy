@@ -25,7 +25,7 @@
     "grid": "4",
     "product": "float",
     "cursor": "spotlight",
-    "loader": "iris",
+    "loader": "none",
     "textfx": "none",
     "hoverfx": "tilt",
     "scrollfx": "smooth",
@@ -260,7 +260,9 @@
     "askAddress": true,
     "askNotes": true,
     "successTitle": "Thank you for your order",
-    "successText": "Pay using the option below, then send us the order so we can confirm it and ship."
+    "successText": "Pay using the option below, then send us the order so we can confirm it and ship.",
+    "verifyEmail": true,
+    "verifyPhone": true
   },
   "payments": {
     "upi": {
@@ -270,7 +272,7 @@
       "label": "UPI"
     },
     "razorpay": {
-      "enabled": false,
+      "enabled": true,
       "link": "",
       "label": "Card, UPI or netbanking (Razorpay)"
     },
@@ -832,7 +834,9 @@
     "auto": "",
     "board": "",
     "count": 12,
-    "items": []
+    "items": [],
+    "api": "https://picaffectz-db.picaffectz-studio.workers.dev",
+    "sid": "mwzifctjopcwx"
   },
   "social": {
     "on": false,
@@ -1175,5 +1179,11 @@
         "children": []
       }
     ]
+  },
+  "account": {
+    "on": true,
+    "by": "email",
+    "dob": true,
+    "gender": true
   }
 }
