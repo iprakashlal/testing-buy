@@ -1,0 +1,125 @@
+{
+  "template": "store",
+  "name": "testing buy",
+  "version": 1,
+  "admin": "admin.html",
+  "exportedAt": "2026-11-27T21:46:29.452Z",
+  "generator": "Site Studio",
+  "studioBuild": {
+    "id": "23fe376",
+    "at": "2026-11-27T17:56:42.797Z"
+  },
+  "badge": "1qt9bdp",
+  "menu": {
+    "items": [
+      {
+        "id": "look"
+      },
+      {
+        "id": "theme"
+      },
+      {
+        "id": "nav",
+        "label": "Menu & sections"
+      },
+      {
+        "id": "menu"
+      },
+      {
+        "id": "home"
+      },
+      {
+        "id": "products"
+      },
+      {
+        "id": "categories"
+      },
+      {
+        "id": "video"
+      },
+      {
+        "id": "social"
+      },
+      {
+        "id": "shop"
+      },
+      {
+        "id": "portfolio"
+      },
+      {
+        "id": "pricing"
+      },
+      {
+        "id": "delivery"
+      },
+      {
+        "id": "gst"
+      },
+      {
+        "id": "checkout"
+      },
+      {
+        "id": "users"
+      },
+      {
+        "id": "payments"
+      },
+      {
+        "id": "orders"
+      },
+      {
+        "id": "contact"
+      },
+      {
+        "id": "static-pages"
+      },
+      {
+        "id": "warranty"
+      },
+      {
+        "id": "emails"
+      },
+      {
+        "id": "features"
+      },
+      {
+        "id": "festival"
+      },
+      {
+        "id": "languages"
+      },
+      {
+        "id": "seo"
+      },
+      {
+        "id": "consent"
+      },
+      {
+        "id": "legal"
+      },
+      {
+        "id": "cms"
+      },
+      {
+        "id": "code"
+      },
+      {
+        "id": "warranty-records"
+      },
+      {
+        "id": "backup"
+      },
+      {
+        "id": "account"
+      }
+    ]
+  },
+  "menuV": "1mi8u0y",
+  "signin": {
+    "api": "https://picaffectz-db.picaffectz-studio.workers.dev",
+    "site": "mwzifctjopcwx",
+    "owner": "iprakashlal",
+    "repo": "testing-buy",
+    "branch": "main"
+  }
+}

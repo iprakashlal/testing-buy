@@ -1,0 +1,1179 @@
+{
+  "theme": {
+    "bg": "#EEF2F7",
+    "surface": "#FFFFFF",
+    "text": "#1B2433",
+    "soft": "#5F6B7D",
+    "line": "#D7DFEA",
+    "accent": "#5B7CFA",
+    "accent2": "#F7A8B8",
+    "sale": "#36C3B0",
+    "fontDisplay": "Sora",
+    "fontBody": "Inter",
+    "radius": 24,
+    "preset": "mist",
+    "layout": "orbit",
+    "nav": "dock",
+    "cards": "glass",
+    "buttons": "gradient",
+    "motionStyle": "blur",
+    "pattern": "mesh",
+    "ornament": "soft",
+    "heading": "gradient",
+    "shead": "pill",
+    "width": "normal",
+    "grid": "4",
+    "product": "float",
+    "cursor": "spotlight",
+    "loader": "iris",
+    "textfx": "none",
+    "hoverfx": "tilt",
+    "scrollfx": "smooth",
+    "overlay": "none",
+    "introBg": "#1B2433",
+    "introFg": "#FFFFFF",
+    "introTitle": "",
+    "logoRadius": 26,
+    "scrollEase": "light",
+    "lineBreaks": "typed",
+    "deep": "#1B2433",
+    "heroArt": "frame",
+    "motif": "celestial",
+    "introFont": "display",
+    "introCase": "upper"
+  },
+  "brand": {
+    "name": "Mitti & Loom",
+    "tagline": "Handcrafted ceramics and woven homeware, made slow",
+    "logo": null,
+    "announcement": "Free shipping on orders over ₹1,999",
+    "showAnnouncement": true,
+    "logoFit": "square",
+    "logoSize": 38,
+    "logoOnHero": false,
+    "heroLogoSize": 72,
+    "logoVideo": null,
+    "showName": true
+  },
+  "seo": {
+    "titlePattern": "{page} · {site}",
+    "keywords": "",
+    "author": "",
+    "image": null,
+    "siteUrl": "https://mittiandloom.in",
+    "themeColor": "",
+    "noindex": false,
+    "googleVerification": "",
+    "meta": [],
+    "title": "Picaffectz",
+    "description": "Small-batch ceramics, linen and paper goods."
+  },
+  "nav": {
+    "crumbs": true,
+    "home": "Home",
+    "shop": "Shop",
+    "portfolio": "Our story",
+    "cart": "Cart",
+    "account": "Account",
+    "showPortfolio": true
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "New collection",
+      "title": "Welcome to\nMitti & Loom",
+      "text": "Handcrafted stoneware ceramics, handloom table linens, and artisanal home decor",
+      "cta": "Shop the collection",
+      "image": null,
+      "slides": {
+        "enabled": false,
+        "items": [],
+        "effect": "fade",
+        "interval": 6,
+        "speed": 1.2,
+        "overlay": 45,
+        "overlayColor": "#000000",
+        "overlayStyle": "left",
+        "textColor": "light",
+        "height": "tall",
+        "dots": true,
+        "arrows": false,
+        "pause": true,
+        "hideArt": true,
+        "artOpacity": 100
+      }
+    },
+    "featuredTitle": "Featured",
+    "featuredText": "Our most-loved pieces this season.",
+    "showCategories": true,
+    "categoriesTitle": "Shop by category",
+    "banner": {
+      "show": true,
+      "title": "Made in small batches",
+      "text": "Every piece is made by a small team. Read how we work and see what we've made for other brands.",
+      "cta": "Read our story",
+      "image": null
+    },
+    "testimonialsTitle": "What customers say",
+    "testimonials": []
+  },
+  "shop": {
+    "title": "Shop",
+    "intro": "Everything we make, in one place.",
+    "sortDefault": "featured",
+    "showSearch": true,
+    "emptyText": "No products match. Try another category or search."
+  },
+  "categories": [
+    {
+      "id": "all",
+      "name": "Our range",
+      "description": "Handcrafted stoneware ceramics, handloom table linens, and artisanal home decor",
+      "image": null
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "slug": "speckled-stoneware-coffee-mug",
+      "name": "Speckled Stoneware Coffee Mug",
+      "category": "all",
+      "price": 650,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": true,
+      "badge": "",
+      "sample": false
+    },
+    {
+      "id": "p2",
+      "slug": "matte-terracotta-serving-bowl",
+      "name": "Matte Terracotta Serving Bowl",
+      "category": "all",
+      "price": 1250,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": true,
+      "badge": "",
+      "sample": false
+    },
+    {
+      "id": "p3",
+      "slug": "indigo-block-print-table-runner",
+      "name": "Indigo Block-Print Table Runner",
+      "category": "all",
+      "price": 980,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": true,
+      "badge": "",
+      "sample": false
+    },
+    {
+      "id": "p4",
+      "slug": "handwoven-cotton-napkin-set-4-pcs",
+      "name": "Handwoven Cotton Napkin Set (4 pcs)",
+      "category": "all",
+      "price": 750,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": true,
+      "badge": "",
+      "sample": false
+    },
+    {
+      "id": "p5",
+      "slug": "brass-ceramic-incense-holder",
+      "name": "Brass & Ceramic Incense Holder",
+      "category": "all",
+      "price": 490,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": false,
+      "badge": "",
+      "sample": false
+    },
+    {
+      "id": "p6",
+      "slug": "glazed-bud-vase-trio",
+      "name": "Glazed Bud Vase Trio",
+      "category": "all",
+      "price": 1450,
+      "compareAt": 0,
+      "images": [],
+      "short": "",
+      "description": "",
+      "features": [],
+      "optionName": "",
+      "options": [],
+      "stock": "in",
+      "featured": false,
+      "badge": "",
+      "sample": false
+    }
+  ],
+  "settings": {
+    "currency": "INR",
+    "shippingFee": 99,
+    "freeShippingOver": 1999,
+    "taxPercent": 0,
+    "taxLabel": "GST",
+    "taxIncluded": true,
+    "orderPrefix": "FG",
+    "minOrder": 0,
+    "maxQty": 10
+  },
+  "checkout": {
+    "title": "Checkout",
+    "intro": "Enter your details and choose how to pay. You'll send us the order on the next screen.",
+    "button": "Place order",
+    "askPhone": true,
+    "askAddress": true,
+    "askNotes": true,
+    "successTitle": "Thank you for your order",
+    "successText": "Pay using the option below, then send us the order so we can confirm it and ship."
+  },
+  "payments": {
+    "upi": {
+      "enabled": false,
+      "vpa": "",
+      "payeeName": "",
+      "label": "UPI"
+    },
+    "razorpay": {
+      "enabled": false,
+      "link": "",
+      "label": "Card, UPI or netbanking (Razorpay)"
+    },
+    "stripe": {
+      "enabled": false,
+      "link": "",
+      "label": "International card (Stripe)"
+    },
+    "paypal": {
+      "enabled": false,
+      "username": "",
+      "label": "PayPal"
+    },
+    "cashfree": {
+      "enabled": false,
+      "label": "UPI, card or netbanking (Cashfree)"
+    },
+    "phonepe": {
+      "enabled": false,
+      "label": "PhonePe (UPI, card, netbanking)"
+    },
+    "cod": {
+      "enabled": true,
+      "label": "Cash on delivery",
+      "note": "Pay when your order arrives."
+    }
+  },
+  "orders": {
+    "whatsapp": "919845067210",
+    "email": "hello@mittiandloom.in",
+    "sendVia": "whatsapp",
+    "messageIntro": "New order"
+  },
+  "contact": {
+    "email": "hello@mittiandloom.in",
+    "phone": "+91 98450 67210",
+    "whatsapp": "919845067210",
+    "instagram": "https://instagram.com/mittiandloom",
+    "address": "42, 12th Main Road, Indiranagar, Bengaluru 560038"
+  },
+  "portfolio": {
+    "eyebrow": "Our story",
+    "title": "A small studio making useful things",
+    "intro": "Mitti & Loom brings together small-batch studio pottery and handwoven textiles crafted by independent artisans across Karnataka and Tamil Nadu.\nEvery piece is wheel-thrown, hand-glazed, or woven on traditional pit looms using natural, sustainably sourced materials designed for everyday living.",
+    "image": null,
+    "storyTitle": "How we work",
+    "story": "Every piece starts as a sketch and a test batch. We only make what we'd use ourselves.\n\nWe work with local makers and pay fairly, and we ship in recycled packaging.",
+    "stats": [
+      {
+        "value": "6",
+        "label": "Years making"
+      },
+      {
+        "value": "40+",
+        "label": "Café partners"
+      },
+      {
+        "value": "12k",
+        "label": "Pieces shipped"
+      }
+    ],
+    "workTitle": "Selected work",
+    "work": [
+      {
+        "title": "Café tableware",
+        "text": "A full set of cups and plates for a neighbourhood café.",
+        "tag": "Commission",
+        "image": null,
+        "link": ""
+      },
+      {
+        "title": "Brand gift boxes",
+        "text": "Corporate gift boxes with linen and a notebook.",
+        "tag": "B2B",
+        "image": null,
+        "link": ""
+      },
+      {
+        "title": "Market stall",
+        "text": "Where it all began: a weekend stall that still runs.",
+        "tag": "Retail",
+        "image": null,
+        "link": ""
+      }
+    ],
+    "ctaTitle": "Find something you'll use every day",
+    "ctaText": "Browse the full collection.",
+    "ctaButton": "Go to the shop"
+  },
+  "policies": [
+    {
+      "id": "shipping",
+      "title": "Shipping",
+      "text": "Orders ship within 3 working days. Delivery usually takes 3 to 7 days in India."
+    },
+    {
+      "id": "refunds",
+      "title": "Returns and refunds",
+      "text": "Contact us within 7 days of delivery if something is damaged or not right. We'll replace it or refund you."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy",
+      "text": "We only use your details to process and deliver your order. We don't sell or share them."
+    },
+    {
+      "id": "terms",
+      "title": "Terms",
+      "text": "Prices include applicable taxes unless stated. Orders are confirmed once payment is received or, for cash on delivery, once we confirm with you."
+    }
+  ],
+  "footer": {
+    "text": "Made in small batches."
+  },
+  "backend": {
+    "enabled": false,
+    "provider": "supabase",
+    "workerUrl": "",
+    "supabaseUrl": "",
+    "anonKey": "",
+    "accounts": true,
+    "wishlist": true,
+    "requireLogin": false
+  },
+  "accountPage": {
+    "title": "Your account",
+    "signInText": "Enter your email and we'll send you a 6-digit code. No password needed."
+  },
+  "labels": {
+    "allProducts": "All products",
+    "viewAll": "View all",
+    "help": "Help",
+    "contact": "Contact"
+  },
+  "cms": {
+    "adminPage": "admin"
+  },
+  "poweredBy": {
+    "show": true
+  },
+  "warranty": {
+    "enabled": false,
+    "title": "Warranty & service status",
+    "intro": "Enter the number on your invoice or product to see its warranty and service status.",
+    "navLabel": "Warranty",
+    "inNav": true,
+    "inFooter": true,
+    "label": "Serial or invoice number",
+    "placeholder": "",
+    "verify": "none",
+    "verifyLabel": "",
+    "button": "Check status",
+    "notFound": "We couldn't find that number. Check it and try again.",
+    "help": "Need help? Contact us and we'll look it up.",
+    "showWarranty": true,
+    "showHistory": true,
+    "showCustomer": false,
+    "statuses": [
+      {
+        "id": "registered",
+        "label": "Registered",
+        "tone": "info"
+      },
+      {
+        "id": "received",
+        "label": "Received for service",
+        "tone": "progress"
+      },
+      {
+        "id": "in-repair",
+        "label": "In repair",
+        "tone": "progress"
+      },
+      {
+        "id": "ready",
+        "label": "Ready for pickup",
+        "tone": "ok"
+      },
+      {
+        "id": "delivered",
+        "label": "Delivered",
+        "tone": "ok"
+      },
+      {
+        "id": "not-covered",
+        "label": "Not covered",
+        "tone": "bad"
+      }
+    ]
+  },
+  "shipping": {
+    "on": false,
+    "rest": "serve",
+    "restFee": "",
+    "restDays": "",
+    "restCod": true,
+    "blockMsg": "",
+    "checkLabel": "",
+    "zones": []
+  },
+  "gst": {
+    "on": false,
+    "legalName": "",
+    "gstin": "",
+    "address": "",
+    "state": "",
+    "pan": "",
+    "prefix": "INV-",
+    "defaultHsn": "",
+    "askGstin": false,
+    "sign": "",
+    "notes": "",
+    "defaultRate": "18"
+  },
+  "loyalty": {
+    "on": false,
+    "earn": 5,
+    "worth": 1,
+    "min": 50,
+    "maxPct": 50
+  },
+  "addons": {
+    "chat": {
+      "on": false,
+      "kind": "whatsapp",
+      "value": "",
+      "label": "Chat with us",
+      "message": "",
+      "side": "right",
+      "showLabel": true,
+      "color": ""
+    },
+    "badge": {
+      "on": false,
+      "text": "",
+      "api": "",
+      "field": "",
+      "link": "",
+      "side": "left"
+    },
+    "code": [],
+    "api": {
+      "on": false,
+      "url": ""
+    }
+  },
+  "emails": {
+    "signin": {
+      "subject": "",
+      "intro": "",
+      "footer": ""
+    },
+    "enquiry": {
+      "intro": "",
+      "footer": ""
+    },
+    "reply": {
+      "on": false,
+      "subject": "",
+      "message": "",
+      "copy": false
+    }
+  },
+  "festival": {
+    "v": 2,
+    "on": true,
+    "style": "both",
+    "position": "top",
+    "lead": "2",
+    "signoff": true,
+    "preview": "",
+    "items": [
+      {
+        "id": "new-year",
+        "name": "New Year",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "lohri",
+        "name": "Lohri",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "sankranti",
+        "name": "Makar Sankranti / Pongal",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "republic-day",
+        "name": "Republic Day",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "shivratri",
+        "name": "Maha Shivratri",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "holi",
+        "name": "Holi",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "eid-fitr",
+        "name": "Eid ul-Fitr",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ugadi",
+        "name": "Ugadi / Gudi Padwa",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "baisakhi",
+        "name": "Baisakhi / Vishu / Tamil New Year",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ram-navami",
+        "name": "Ram Navami",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "easter",
+        "name": "Good Friday and Easter",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "eid-adha",
+        "name": "Eid ul-Adha (Bakrid)",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "buddha-purnima",
+        "name": "Buddha Purnima",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "independence-day",
+        "name": "Independence Day",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "raksha-bandhan",
+        "name": "Raksha Bandhan",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "janmashtami",
+        "name": "Janmashtami",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ganesh-chaturthi",
+        "name": "Ganesh Chaturthi",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "onam",
+        "name": "Onam",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "gandhi-jayanti",
+        "name": "Gandhi Jayanti",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "navratri",
+        "name": "Navratri and Dussehra",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "diwali",
+        "name": "Diwali",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "guru-nanak",
+        "name": "Guru Nanak Jayanti",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "christmas",
+        "name": "Christmas",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      }
+    ],
+    "custom": []
+  },
+  "consent": {
+    "on": false,
+    "wording": "auto",
+    "try": "",
+    "india": {
+      "title": "Your consent matters",
+      "text": "We use cookies and similar tools to run this website and, with your consent, to understand how it is used and to show you relevant offers. We use your personal data only for the purposes listed here, in line with India's Digital Personal Data Protection Act, 2023. You can withdraw your consent at any time from “Cookie settings”.",
+      "accept": "Accept all",
+      "decline": "Decline",
+      "manage": "Choose purposes",
+      "save": "Save my choices",
+      "extra": "To see, correct or erase your data, or to raise a grievance, contact us using the details on this site. You may also approach the Data Protection Board of India."
+    },
+    "intl": {
+      "title": "We value your privacy",
+      "text": "We use cookies and similar technologies. Necessary ones make the site work. With your permission we also use them to measure visits and to personalise content and ads. You can accept all, reject the non-essential ones or choose by category, and change your mind at any time in “Cookie settings”.",
+      "accept": "Accept all",
+      "decline": "Reject non-essential",
+      "manage": "Manage preferences",
+      "save": "Save preferences",
+      "extra": ""
+    },
+    "policyLabel": "Privacy policy",
+    "policyPage": "",
+    "policyUrl": "",
+    "categories": [
+      {
+        "id": "necessary",
+        "label": "Strictly necessary",
+        "text": "Needed for the site to work: your choices here, your cart and signing in. Always on.",
+        "on": true
+      },
+      {
+        "id": "analytics",
+        "label": "Analytics",
+        "text": "Help us count visits and see which pages are used, so we can improve the site.",
+        "on": true
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing",
+        "text": "Used to show relevant ads and measure campaigns, on this site and others.",
+        "on": true
+      },
+      {
+        "id": "preferences",
+        "label": "Preferences",
+        "text": "Remember settings such as language or region, and run extras like chat boxes and embedded videos.",
+        "on": true
+      }
+    ],
+    "mode": "optin",
+    "showDecline": true,
+    "showManage": true,
+    "equal": true,
+    "closeX": false,
+    "lock": false,
+    "layout": "bar",
+    "position": "bottom",
+    "side": "left",
+    "look": "theme",
+    "months": "6",
+    "version": 1,
+    "reopen": true,
+    "footerLink": true,
+    "reopenLabel": "Cookie settings",
+    "gpc": true,
+    "gcm": false
+  },
+  "video": {
+    "on": false,
+    "url": "",
+    "file": null,
+    "poster": null,
+    "layout": "center",
+    "place": "top",
+    "ratio": "16:9",
+    "eyebrow": "",
+    "title": "",
+    "text": "",
+    "links": [],
+    "auto": false,
+    "controls": true,
+    "round": true
+  },
+  "wall": {
+    "on": false,
+    "network": "instagram",
+    "handle": "",
+    "url": "",
+    "eyebrow": "",
+    "title": "",
+    "text": "",
+    "button": "",
+    "layout": "auto",
+    "cols": "",
+    "shape": "",
+    "captions": "hover",
+    "place": "bottom",
+    "auto": "",
+    "board": "",
+    "count": 12,
+    "items": []
+  },
+  "social": {
+    "on": false,
+    "title": "",
+    "style": "badges",
+    "align": "center",
+    "graphics": "icons",
+    "shape": "circle",
+    "fill": "outline",
+    "size": "m",
+    "items": [
+      {
+        "kind": "instagram",
+        "url": "https://instagram.com/mittiandloom",
+        "label": "",
+        "graphic": "auto",
+        "icon": null
+      },
+      {
+        "kind": "whatsapp",
+        "url": "https://wa.me/919845067210",
+        "label": "",
+        "graphic": "auto",
+        "icon": null
+      }
+    ]
+  },
+  "maintenance": {
+    "on": false,
+    "title": "We'll be back soon",
+    "text": "We're making a few improvements. Please check back in a little while.",
+    "back": "",
+    "button": {
+      "label": "",
+      "url": ""
+    },
+    "contact": "",
+    "look": "page",
+    "showLogo": true
+  },
+  "i18n": {
+    "on": false,
+    "base": {
+      "code": "en",
+      "name": "English"
+    },
+    "langs": [
+      {
+        "code": "hi",
+        "name": "हिन्दी",
+        "on": false
+      },
+      {
+        "code": "mr",
+        "name": "मराठी",
+        "on": false
+      },
+      {
+        "code": "gu",
+        "name": "ગુજરાતી",
+        "on": false
+      },
+      {
+        "code": "pa",
+        "name": "ਪੰਜਾਬੀ",
+        "on": false
+      },
+      {
+        "code": "bn",
+        "name": "বাংলা",
+        "on": false
+      },
+      {
+        "code": "as",
+        "name": "অসমীয়া",
+        "on": false
+      },
+      {
+        "code": "or",
+        "name": "ଓଡ଼ିଆ",
+        "on": false
+      },
+      {
+        "code": "ta",
+        "name": "தமிழ்",
+        "on": false
+      },
+      {
+        "code": "te",
+        "name": "తెలుగు",
+        "on": false
+      },
+      {
+        "code": "kn",
+        "name": "ಕನ್ನಡ",
+        "on": false
+      },
+      {
+        "code": "ml",
+        "name": "മലയാളം",
+        "on": false
+      }
+    ],
+    "t": {},
+    "paths": [
+      "account.ui.signTitle",
+      "account.ui.signText",
+      "account.ui.tabNow",
+      "account.ui.tabOrders",
+      "account.ui.tabProfile",
+      "account.ui.hello",
+      "account.ui.welcome",
+      "account.ui.emptyNow",
+      "account.ui.emptyOrders",
+      "account.ui.coDetails",
+      "account.ui.coAddress",
+      "account.ui.coPay",
+      "account.ui.coOrder",
+      "account.ui.coTrust",
+      "account.ui.coNote",
+      "brand.name",
+      "brand.tagline",
+      "brand.announcement",
+      "nav.home",
+      "nav.shop",
+      "nav.portfolio",
+      "nav.cart",
+      "nav.account",
+      "menu.items.*.label",
+      "menu.items.*.children.*.label",
+      "menu.items.*.children.*.children.*.label",
+      "home.hero.eyebrow",
+      "home.hero.title",
+      "home.hero.text",
+      "home.hero.cta",
+      "home.hero.slides.items.*.title",
+      "home.hero.slides.items.*.text",
+      "home.featuredTitle",
+      "home.featuredText",
+      "home.categoriesTitle",
+      "home.banner.title",
+      "home.banner.text",
+      "home.banner.cta",
+      "home.testimonialsTitle",
+      "home.testimonials.*.quote",
+      "home.testimonials.*.name",
+      "home.testimonials.*.role",
+      "products.*.name",
+      "products.*.short",
+      "products.*.description",
+      "products.*.features.*",
+      "products.*.optionName",
+      "products.*.badge",
+      "products.*.options.*",
+      "products.*.kindName",
+      "products.*.kinds.*.label",
+      "reviews.alertTo",
+      "inventory.alertTo",
+      "categories.*.name",
+      "categories.*.description",
+      "video.eyebrow",
+      "video.title",
+      "video.text",
+      "video.links.*.label",
+      "wall.board",
+      "wall.eyebrow",
+      "wall.title",
+      "wall.text",
+      "wall.button",
+      "wall.items.*.caption",
+      "social.title",
+      "social.items.*.label",
+      "shop.title",
+      "shop.intro",
+      "shop.emptyText",
+      "portfolio.eyebrow",
+      "portfolio.title",
+      "portfolio.intro",
+      "portfolio.storyTitle",
+      "portfolio.story",
+      "portfolio.stats.*.value",
+      "portfolio.stats.*.label",
+      "portfolio.workTitle",
+      "portfolio.work.*.title",
+      "portfolio.work.*.tag",
+      "portfolio.work.*.text",
+      "portfolio.ctaTitle",
+      "portfolio.ctaText",
+      "portfolio.ctaButton",
+      "settings.taxLabel",
+      "settings.orderPrefix",
+      "shipping.restDays",
+      "shipping.blockMsg",
+      "shipping.checkLabel",
+      "invoice.title",
+      "invoice.lblNo",
+      "invoice.lblDate",
+      "invoice.lblOrder",
+      "invoice.lblSupply",
+      "invoice.lblBill",
+      "invoice.lblContact",
+      "invoice.lblItem",
+      "invoice.lblHsn",
+      "invoice.lblQty",
+      "invoice.lblRate",
+      "invoice.lblTaxable",
+      "invoice.lblAmount",
+      "invoice.lblTotal",
+      "invoice.lblWords",
+      "invoice.lblSummary",
+      "invoice.bank",
+      "invoice.lblBank",
+      "invoice.terms",
+      "invoice.lblTerms",
+      "invoice.thanks",
+      "invoice.footer",
+      "checkout.title",
+      "checkout.button",
+      "checkout.intro",
+      "checkout.successTitle",
+      "checkout.successText",
+      "recovery.subject",
+      "recovery.body",
+      "recovery.offer",
+      "recovery.button",
+      "orders.messageIntro",
+      "contact.address",
+      "policies.*.title",
+      "policies.*.text",
+      "footer.text",
+      "labels.allProducts",
+      "labels.viewAll",
+      "labels.help",
+      "labels.contact",
+      "staticPages.*.title",
+      "staticPages.*.subtitle",
+      "staticPages.*.updated",
+      "staticPages.*.body",
+      "staticPages.*.navLabel",
+      "warranty.title",
+      "warranty.navLabel",
+      "warranty.intro",
+      "warranty.label",
+      "warranty.placeholder",
+      "warranty.verifyLabel",
+      "warranty.button",
+      "warranty.notFound",
+      "warranty.help",
+      "warranty.statuses.*.label",
+      "festival.items.*.message",
+      "seo.title",
+      "seo.titlePattern",
+      "seo.description",
+      "seo.keywords",
+      "seo.author",
+      "seo.googleVerification",
+      "seo.meta.*.name",
+      "seo.meta.*.content",
+      "consent.india.title",
+      "consent.india.text",
+      "consent.india.accept",
+      "consent.india.decline",
+      "consent.india.manage",
+      "consent.india.save",
+      "consent.india.extra",
+      "consent.intl.title",
+      "consent.intl.text",
+      "consent.intl.accept",
+      "consent.intl.decline",
+      "consent.intl.manage",
+      "consent.intl.save",
+      "consent.intl.extra",
+      "consent.policyLabel",
+      "consent.categories.*.label",
+      "consent.categories.*.text",
+      "legal.name",
+      "legal.address",
+      "legal.cin",
+      "privacy.formText",
+      "maintenance.title",
+      "maintenance.text",
+      "maintenance.back",
+      "maintenance.button.label",
+      "maintenance.contact"
+    ],
+    "ui": [],
+    "auto": true,
+    "place": "menu",
+    "preview": ""
+  },
+  "menu": {
+    "custom": false,
+    "hover": true,
+    "arrows": true,
+    "mobileOpen": false,
+    "items": [
+      {
+        "id": "mi-wk40jc",
+        "label": "Home",
+        "show": true,
+        "to": "home",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      },
+      {
+        "id": "mi-n03rdb",
+        "label": "Shop",
+        "show": true,
+        "to": "shop",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": [
+          {
+            "id": "mi-b3c7z3",
+            "label": "Our range",
+            "show": true,
+            "to": "cat",
+            "page": "",
+            "cat": "all",
+            "url": "",
+            "newTab": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "mi-4zedke",
+        "label": "Our story",
+        "show": true,
+        "to": "portfolio",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      }
+    ]
+  }
+}
